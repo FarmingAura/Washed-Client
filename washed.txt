@@ -1,0 +1,14 @@
+§e§lWashed-Client v3 is out!
+§a§lJoin our Discord to get the update §3§ldiscord.gg/LineHack
+§b§lHere's what's new:
+* Fully revamped UI: new main menu, loading screen, and settings
+* Cleaner layouts, smoother animations, and a refreshed colour scheme
+* Improved proxy fetching: faster, more reliable, and better filtered
+* Dead and slow proxies are now dropped automatically
+* Broader compatibility across more Minecraft versions
+* Better support for different launchers and Java versions
+* Improved stability and performance
+* Fixed various small bugs
+* Updated translations
+---------------------------------------------------
+§7Thanks for using Washed-Client | v3
